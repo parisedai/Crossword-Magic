@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Crossword Magic</string>
+    <string name="placeholder_text">"Number of Words in Default Puzzle: "</string>
+    <string name="tab_title_puzzle">Puzzle</string>
+    <string name="tab_title_clues">Clues</string>
+    <string name="clue_header_across">Across</string>
+    <string name="clue_header_down">Down</string>
+    <string name="dialog_guess_title">Guess for %1$d</string>
+    <string name="dialog_guess_message">X: %1$d, Y: %2$d, Box: %3$d</string>
+    <string name="dialog_guess_hint">Enter your word</string>
+    <string name="dialog_submit">Submit</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="message_guess_correct">Correct!</string>
+    <string name="message_guess_incorrect">Incorrect guess. Try again.</string>
+    <string name="message_puzzle_solved">Puzzle solved. Congratulations!</string>
+</resources>
