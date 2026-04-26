@@ -19,6 +19,7 @@ import java.util.List;
 
 import edu.jsu.mcis.cs408.crosswordmagic.R;
 import edu.jsu.mcis.cs408.crosswordmagic.model.Puzzle;
+import edu.jsu.mcis.cs408.crosswordmagic.model.PuzzleListItem;
 import edu.jsu.mcis.cs408.crosswordmagic.model.Word;
 import edu.jsu.mcis.cs408.crosswordmagic.model.WordDirection;
 
@@ -162,6 +163,45 @@ public class PuzzleDAO {
         }
 
         return puzzle;
+
+    }
+
+    public PuzzleListItem[] list() {
+
+        SQLiteDatabase db = daoFactory.getWritableDatabase();
+        PuzzleListItem[] result = list(db);
+        db.close();
+        return result;
+
+    }
+
+    public PuzzleListItem[] list(SQLiteDatabase db) {
+
+        ArrayList<PuzzleListItem> puzzles = new ArrayList<>();
+
+        String query = daoFactory.getProperty("sql_list_puzzles");
+        Cursor cursor = db.rawQuery(query, null);
+
+        if (cursor.moveToFirst()) {
+
+            String idField = daoFactory.getProperty("sql_field_id");
+            String nameField = daoFactory.getProperty("sql_field_name");
+
+            do {
+
+                Integer id = cursor.getInt(cursor.getColumnIndexOrThrow(idField));
+                String name = cursor.getString(cursor.getColumnIndexOrThrow(nameField));
+
+                puzzles.add(new PuzzleListItem(id, name));
+
+            }
+            while (cursor.moveToNext());
+
+        }
+
+        cursor.close();
+
+        return puzzles.toArray(new PuzzleListItem[]{});
 
     }
 

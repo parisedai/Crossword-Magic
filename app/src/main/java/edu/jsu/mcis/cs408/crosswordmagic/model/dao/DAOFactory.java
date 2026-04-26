@@ -78,6 +78,10 @@ public class DAOFactory extends SQLiteOpenHelper {
         return new GuessDAO(this);
     }
 
+    public WebServiceDAO getWebServiceDAO() {
+        return new WebServiceDAO(this);
+    }
+
     public String getProperty(String key) {
         return (properties.getProperty(key));
     }

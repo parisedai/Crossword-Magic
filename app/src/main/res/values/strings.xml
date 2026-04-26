@@ -13,4 +13,14 @@
     <string name="message_guess_correct">Correct!</string>
     <string name="message_guess_incorrect">Incorrect guess. Try again.</string>
     <string name="message_puzzle_solved">Puzzle solved. Congratulations!</string>
+    <string name="welcome_title">Welcome to Crossword Magic</string>
+    <string name="welcome_subtitle">Choose a puzzle to play</string>
+    <string name="label_select_puzzle">Select Puzzle</string>
+    <string name="button_play_puzzle">Play Puzzle</string>
+    <string name="button_get_new_puzzles">Get New Puzzles</string>
+    <string name="menu_title">Available Web Puzzles</string>
+    <string name="menu_subtitle">Select a puzzle and download it to play</string>
+    <string name="button_download_play">Download and Play</string>
+    <string name="message_select_puzzle">Please select a puzzle first.</string>
+    <string name="message_download_failed">Could not download puzzle.</string>
 </resources>

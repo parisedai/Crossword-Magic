@@ -7,6 +7,9 @@ public class CrosswordMagicController extends AbstractController {
     public static final String TEST_PROPERTY = "TestProperty";
 
     public static final String PUZZLE_LIST_PROPERTY = "PuzzleList";
+    public static final String WEB_PUZZLE_LIST_PROPERTY = "WebPuzzleList";
+    public static final String DOWNLOAD_PUZZLE_PROPERTY = "DownloadPuzzle";
+    public static final String DOWNLOADED_PUZZLE_ID_PROPERTY = "DownloadedPuzzleId";
 
     public static final String CLUES_ACROSS_PROPERTY = "CluesAcross";
     public static final String CLUES_DOWN_PROPERTY = "CluesDown";
@@ -26,6 +29,10 @@ public class CrosswordMagicController extends AbstractController {
 
     public void getPuzzleList() {
         getModelProperty(PUZZLE_LIST_PROPERTY);
+    }
+
+    public void getWebPuzzleList() {
+        getModelProperty(WEB_PUZZLE_LIST_PROPERTY);
     }
 
     public void getCluesAcross() {
@@ -50,6 +57,10 @@ public class CrosswordMagicController extends AbstractController {
 
     public void setGuess(HashMap<String, String> params) {
         setModelProperty(GUESS_PROPERTY, params);
+    }
+
+    public void setDownloadPuzzle(Integer webPuzzleId) {
+        setModelProperty(DOWNLOAD_PUZZLE_PROPERTY, webPuzzleId);
     }
 
 }
