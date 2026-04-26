@@ -23,4 +23,5 @@
     <string name="button_download_play">Download and Play</string>
     <string name="message_select_puzzle">Please select a puzzle first.</string>
     <string name="message_download_failed">Could not download puzzle.</string>
+    <string name="message_web_list_failed">Could not load web puzzles. Check Internet and try again.</string>
 </resources>
